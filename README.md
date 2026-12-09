@@ -1,2 +1,0 @@
-# andrappspolicy
-Apps Policies
