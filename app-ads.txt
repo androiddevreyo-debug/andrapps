@@ -1,2 +1,2 @@
 # Direct app inventory sellers
-inrbucks.in, pub-6389277150265672, DIRECT, f08c47fec0942fa0
+google.com, pub-6389277150265672, DIRECT, f08c47fec0942fa0
