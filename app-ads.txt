@@ -1,3 +1,2 @@
 # Direct app inventory sellers
 google.com, pub-6389277150265672, DIRECT, f08c47fec0942fa0
-admob.com, pub-6389277150265672, DIRECT, f08c47fec0942fa0
